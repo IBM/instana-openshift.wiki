@@ -8,9 +8,9 @@ https://github.com/IBM/instana-openshift
 
 # Technologies
 
-Instana
-OpenShift
-Microservices
+* Instana
+* OpenShift
+* Microservices
 
 # Summary
 
