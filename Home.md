@@ -31,7 +31,7 @@ With Bee Travels being a microservice application, it has services that depend o
 
 # Flow
 
-![](img/architecture.png)
+![](https://github.com/IBM/instana-openshift/blob/main/img/architecture.png)
 
 1. The Puppeteer script generates traffic to the Bee Travels application running in the OpenShift cluster.
 2. The Instana code in each service of the Bee Travels application sends data about each respective service to the Instana Agent operator in the OpenShift cluster.
