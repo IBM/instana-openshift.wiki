@@ -14,7 +14,7 @@ https://github.com/IBM/instana-openshift
 
 # Summary
 
-In this code pattern, we will integrate [Instana](https://www.instana.com/) with a polyglot microservice travel application on OpenShift. We will generate traffic to the application using [Puppeteer](https://developers.google.com/web/tools/puppeteer/) and analyze the traffic on the Instana dashboard. The travel application used in this code pattern is a part of the [Bee Travels](https://bee-travels.github.io/) project that focuses on some of the first version services of the application. The services included in this code pattern are:
+In this code pattern, we will integrate Instana with a polyglot microservice travel application on OpenShift. Instana is a fully automated Enterprise Observability solution, with infrastructure monitoring and Application Performance Management (APM), designed specifically for the challenges of managing microservice and cloud-native applications. We will generate traffic to the application using Puppeteer and analyze the traffic on the Instana dashboard. The travel application used in this code pattern is a part of the Bee Travels project that focuses on some of the first version services of the application. The services included in this code pattern are:
 * Destination v1 (Node.js)
 * Car Rental v1 (Node.js)
 * Hotel v1 (Python)
@@ -27,7 +27,7 @@ Bee Travels is a polyglot demo microservice application that is created to demon
 
 Bee Travels uses best practices in the software development lifecycle and wildly used open source technologies. This application encompasses the full developer life cycle experience and is also written in recommended coding languages.
 
-With Bee Travels being a microservice application, it has services that depend on one another as well as the application depending on various cloud-native technologies. This is where Instana comes into play. Instana is a fully automated Application Performance Management (APM) solution designed specifically for the challenges of managing microservice and cloud-native applications. Instana ingests observability metrics, traces every request, and profiles every process automatically. Instana breaks through your application environment complexity to show how everything fits together in context. This can help in visualizing how your application compenents work together as well as debugging errors in your application.
+With Bee Travels being a microservice application, it has services that depend on one another as well as the application depending on various cloud-native technologies. This is where Instana comes into play. Instana is a fully automated Enterprise Observability solution, with infrastructure monitoring and Application Performance Management (APM) solution designed specifically for the challenges of managing microservice and cloud-native applications. Instana ingests observability metrics, traces every request, and profiles every process automatically. Instana breaks through your application environment complexity to show how everything fits together in context. This can help in visualizing how your application components work together as well as debugging errors in your application.
 
 # Flow
 
